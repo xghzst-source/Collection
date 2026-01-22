@@ -1,0 +1,9 @@
+This one is a little more diverse, though it covers some imortant bases.
+
+Our main responsibility here is managing the terminal and doing so in an asthetically pleasing manner.
+
+We also encorperate http requests, json extraction and safe HTML escaping, these are crucial concepts when working
+with data from the internet or any http request in general.
+
+We also make use of managing I/O efficiently and safely as well as tracking data throughout and even going as far as
+to convert said data into different formats at the end.

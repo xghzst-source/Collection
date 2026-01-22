@@ -1,0 +1,4 @@
+{
+    "API": "https://opentdb.com/api.php?type=multiple&amount=",
+    "count": 10
+}

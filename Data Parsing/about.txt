@@ -1,0 +1,4 @@
+Tokenizing data, then parsing the tokens is a great way to learn language design, structure and means of translation.
+
+Tokens are used everywhere, this simple version reflects how some token based systems can operate, and more imporantly
+do so while considering execution time, recursion depth limits etc.

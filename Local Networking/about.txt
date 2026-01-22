@@ -1,0 +1,16 @@
+Local networking is an imortant first step in several areas:
+
+    - Game development
+    - Cybersecurity
+    - App development
+    - Server development
+
+and more of course.
+
+Learning how to take advantage of TCP sockets is much more meaningful than UDP, as it contains more responsibilities
+and potential for error. It ensures you are aware of what you are doing.
+
+TCP is also the foundation for many other means of communication in ALL areas, hence the design choices.
+
+P.S: I thought it might be useful to include both the server and client side of things, though the server model is
+much more complete and includes the most imporant information.
